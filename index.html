@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Xellarant portfolio: .NET applications, legacy modernization, SQLite runtime tooling, and release automation."
+    >
+    <title>Xellarant | Software Engineering Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Xellarant home">
+        <span class="brand-mark" aria-hidden="true">X</span>
+        <span>Xellarant</span>
+      </a>
+      <nav aria-label="Portfolio navigation">
+        <a href="#projects">Projects</a>
+        <a href="#focus">Focus</a>
+        <a href="#case-studies">Case Studies</a>
+        <a href="https://github.com/Xellarant" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-band">
+        <div class="hero-copy">
+          <h1>Xellarant</h1>
+          <p class="lead">
+            Software engineer building .NET applications, legacy modernization
+            paths, SQLite runtimes, and practical release workflows.
+          </p>
+          <p>
+            Recent work turns complicated domain systems into usable software:
+            a modern D&amp;D character builder, an XML-to-SQLite rules engine,
+            and cross-platform alpha release automation.
+          </p>
+          <div class="hero-actions" aria-label="Primary links">
+            <a class="button button-primary" href="#projects">View Projects</a>
+            <a class="button button-secondary" href="https://github.com/Xellarant" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Project system preview">
+          <div class="system-frame">
+            <div class="frame-top">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="project-snapshot aurora-snapshot">
+              <img
+                src="assets/aurora-reflections-logo.png"
+                alt="Aurora Reflections logo"
+              >
+              <div>
+                <strong>Aurora Lights</strong>
+                <p>Modern client with legacy file compatibility.</p>
+              </div>
+            </div>
+            <div class="data-snapshot" aria-label="AuroraTranslator data pipeline">
+              <div class="schema-block">
+                <span>XML sources</span>
+                <span>rules + support</span>
+                <span>SQLite runtime</span>
+              </div>
+              <div class="query-lines" aria-hidden="true">
+                <i></i>
+                <i></i>
+                <i></i>
+                <i></i>
+              </div>
+            </div>
+            <div class="release-snapshot" aria-label="Wild Spirits release workflow">
+              <span>Build alpha</span>
+              <span>Package assets</span>
+              <span>Publish prerelease</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section-band">
+        <div class="section-heading">
+          <h2>Featured Projects</h2>
+          <p>
+            Three recent projects showing application modernization, backend
+            data/runtime work, and release automation.
+          </p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-art art-aurora" aria-hidden="true">
+              <span>Aurora</span>
+            </div>
+            <h3>Aurora Lights</h3>
+            <p>
+              A community-led modernization of the legacy Aurora character
+              builder, centered on a .NET 10 MAUI / Blazor Hybrid client that
+              preserves existing characters and XML content.
+            </p>
+            <ul>
+              <li>Modern desktop-first client</li>
+              <li>SQLite-backed compendium workflows</li>
+              <li>Installer, updater, and beta release pipeline</li>
+            </ul>
+            <a href="https://github.com/Idle-Handz/Aurora-Lights" target="_blank" rel="noopener">Open repository</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-art art-translator" aria-hidden="true">
+              <span>XML</span>
+              <span>SQL</span>
+            </div>
+            <h3>AuroraTranslator</h3>
+            <p>
+              A .NET 10 CLI and runtime foundation that imports Aurora XML into
+              SQLite, evaluates rules, and emits app-facing character state.
+            </p>
+            <ul>
+              <li>XML import and package precedence</li>
+              <li>Expression parsing and runtime evaluation</li>
+              <li>Diagnostics and regression baselines</li>
+            </ul>
+            <a href="https://github.com/Xellarant/AuroraTranslator" target="_blank" rel="noopener">Open repository</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-art art-spirits" aria-hidden="true">
+              <span>Alpha</span>
+            </div>
+            <h3>Wild Spirits</h3>
+            <p>
+              A visual novel project with manual GitHub Actions workflows for
+              producing friend-facing alpha builds across desktop and mobile
+              targets.
+            </p>
+            <ul>
+              <li>Windows, macOS, Android, and iOS-oriented artifacts</li>
+              <li>Tester-friendly prerelease packaging</li>
+              <li>Clear separation of alpha sharing and store signing</li>
+            </ul>
+            <span class="private-note">Private repository</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="focus" class="focus-section section-band">
+        <div class="section-heading">
+          <h2>Technical Focus</h2>
+          <p>
+            The work sits where product continuity, domain rules, and practical
+            delivery meet.
+          </p>
+        </div>
+        <div class="focus-list">
+          <div>
+            <h3>.NET applications</h3>
+            <p>C#, .NET 10, MAUI, Blazor Hybrid, WPF modernization.</p>
+          </div>
+          <div>
+            <h3>Data runtimes</h3>
+            <p>SQLite schema design, XML import pipelines, query surfaces.</p>
+          </div>
+          <div>
+            <h3>Rules and compatibility</h3>
+            <p>Expression evaluation, migration paths, regression fixtures.</p>
+          </div>
+          <div>
+            <h3>Release automation</h3>
+            <p>GitHub Actions, prereleases, installers, tester artifacts.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="case-studies" class="section-band">
+        <div class="section-heading">
+          <h2>Case Study Highlights</h2>
+          <p>
+            A closer look at the engineering shape behind the featured work.
+          </p>
+        </div>
+
+        <div class="case-study">
+          <div>
+            <h3>Aurora Lights</h3>
+            <p>
+              The challenge is preserving a real user's existing character files
+              and content library while moving the app toward a modern client.
+            </p>
+          </div>
+          <dl>
+            <div>
+              <dt>Built</dt>
+              <dd>MAUI / Blazor Hybrid app, compatibility layer, shared logic, and beta release flow.</dd>
+            </div>
+            <div>
+              <dt>Result</dt>
+              <dd>A gradual bridge from the legacy desktop program toward a modern Aurora experience.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="case-study">
+          <div>
+            <h3>AuroraTranslator</h3>
+            <p>
+              Aurora XML behaves like structured content and a rules DSL, so the
+              runtime needs query speed without flattening away important source
+              detail.
+            </p>
+          </div>
+          <dl>
+            <div>
+              <dt>Built</dt>
+              <dd>SQLite importer, expression parser, diagnostics, app-facing views, and character-state evaluator.</dd>
+            </div>
+            <div>
+              <dt>Result</dt>
+              <dd>A builder-ready runtime foundation that still respects legacy authoring formats.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="case-study">
+          <div>
+            <h3>Wild Spirits</h3>
+            <p>
+              Early testers need repeatable builds without the overhead of a
+              production app-store release process.
+            </p>
+          </div>
+          <dl>
+            <div>
+              <dt>Built</dt>
+              <dd>Manual alpha workflows, cleaner release assets, Android APK sharing, and iOS build artifacts.</dd>
+            </div>
+            <div>
+              <dt>Result</dt>
+              <dd>A practical path for distributing alpha builds and gathering feedback.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Available for software engineering conversations.</p>
+      <a href="https://github.com/Xellarant" target="_blank" rel="noopener">github.com/Xellarant</a>
+    </footer>
+  </body>
+</html>
