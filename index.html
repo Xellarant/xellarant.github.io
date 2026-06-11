@@ -5,15 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta
       name="description"
-      content="Xellarant portfolio: .NET applications, legacy modernization, SQLite runtime tooling, and release automation."
+      content="Xellarant portfolio: .NET applications, Aurora XML tooling, legacy modernization, SQLite runtimes, and release automation."
     >
     <title>Xellarant | Software Engineering Portfolio</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
     <header class="site-header">
       <a class="brand" href="#top" aria-label="Xellarant home">
-        <span class="brand-mark" aria-hidden="true">X</span>
+        <span class="brand-mark" aria-hidden="true">
+          <img src="assets/xellarant-mark.png" alt="">
+        </span>
         <span>Xellarant</span>
       </a>
       <nav aria-label="Portfolio navigation">
@@ -29,13 +34,14 @@
         <div class="hero-copy">
           <h1>Xellarant</h1>
           <p class="lead">
-            Software engineer building .NET applications, legacy modernization
-            paths, SQLite runtimes, and practical release workflows.
+            Software engineer building practical .NET tools for legacy
+            modernization, data-rich runtimes, and release workflows real users
+            can live with.
           </p>
           <p>
-            Recent work turns complicated domain systems into usable software:
-            a modern D&amp;D character builder, an XML-to-SQLite rules engine,
-            and cross-platform alpha release automation.
+            I like the in-between work: preserving existing content, making
+            complex rules understandable, and getting polished builds into
+            people's hands without turning the process into theater.
           </p>
           <div class="hero-actions" aria-label="Primary links">
             <a class="button button-primary" href="#projects">View Projects</a>
@@ -43,40 +49,33 @@
           </div>
         </div>
 
-        <div class="hero-visual" aria-label="Project system preview">
-          <div class="system-frame">
-            <div class="frame-top">
-              <span></span>
-              <span></span>
-              <span></span>
+        <div class="hero-visual" aria-label="Personal engineering identity">
+          <div class="identity-panel">
+            <img
+              class="signature-logo"
+              src="assets/xellarant-signature.png"
+              alt="Hand-drawn Xellarant logo"
+            >
+            <div class="identity-note">
+              <strong>Personal rule</strong>
+              <p>
+                Keep the old thing useful while the better thing learns to stand
+                on its own.
+              </p>
             </div>
-            <div class="project-snapshot aurora-snapshot">
-              <img
-                src="assets/aurora-reflections-logo.png"
-                alt="Aurora Reflections logo"
-              >
+            <div class="craft-list">
               <div>
-                <strong>Aurora Lights</strong>
-                <p>Modern client with legacy file compatibility.</p>
+                <span>01</span>
+                <p>Read the system before rewriting it.</p>
               </div>
-            </div>
-            <div class="data-snapshot" aria-label="AuroraTranslator data pipeline">
-              <div class="schema-block">
-                <span>XML sources</span>
-                <span>rules + support</span>
-                <span>SQLite runtime</span>
+              <div>
+                <span>02</span>
+                <p>Make the runtime understandable.</p>
               </div>
-              <div class="query-lines" aria-hidden="true">
-                <i></i>
-                <i></i>
-                <i></i>
-                <i></i>
+              <div>
+                <span>03</span>
+                <p>Ship something people can actually open.</p>
               </div>
-            </div>
-            <div class="release-snapshot" aria-label="Wild Spirits release workflow">
-              <span>Build alpha</span>
-              <span>Package assets</span>
-              <span>Publish prerelease</span>
             </div>
           </div>
         </div>
@@ -86,8 +85,8 @@
         <div class="section-heading">
           <h2>Featured Projects</h2>
           <p>
-            Three recent projects showing application modernization, backend
-            data/runtime work, and release automation.
+            Recent work across product continuity, domain rules, and practical
+            delivery.
           </p>
         </div>
 
@@ -105,6 +104,7 @@
             <ul>
               <li>Modern desktop-first client</li>
               <li>SQLite-backed compendium workflows</li>
+              <li>Content-source support including Book of Xellarant</li>
               <li>Installer, updater, and beta release pipeline</li>
             </ul>
             <a href="https://github.com/Idle-Handz/Aurora-Lights" target="_blank" rel="noopener">Open repository</a>
@@ -126,6 +126,26 @@
               <li>Diagnostics and regression baselines</li>
             </ul>
             <a href="https://github.com/Xellarant/AuroraTranslator" target="_blank" rel="noopener">Open repository</a>
+          </article>
+
+          <article class="project-card">
+            <div class="project-art art-helper" aria-hidden="true">
+              <span>PDF</span>
+              <span>Review</span>
+              <span>XML</span>
+            </div>
+            <h3>Aurora XML Helper</h3>
+            <p>
+              A static browser tool for converting text/OCR D&amp;D supplement
+              PDFs into Aurora-compatible XML with deterministic local parsing,
+              review, validation, and export workflows.
+            </p>
+            <ul>
+              <li>Browser-local PDF text extraction</li>
+              <li>Editable review tabs and Aurora shape validation</li>
+              <li>Parser patterns informed by real content-source authoring</li>
+            </ul>
+            <a href="https://xellarant.github.io/AuroraXMLHelper/" target="_blank" rel="noopener">Open live app</a>
           </article>
 
           <article class="project-card">
@@ -163,7 +183,7 @@
           </div>
           <div>
             <h3>Data runtimes</h3>
-            <p>SQLite schema design, XML import pipelines, query surfaces.</p>
+            <p>SQLite schema design, XML import pipelines, browser-local authoring tools.</p>
           </div>
           <div>
             <h3>Rules and compatibility</h3>
@@ -195,7 +215,11 @@
           <dl>
             <div>
               <dt>Built</dt>
-              <dd>MAUI / Blazor Hybrid app, compatibility layer, shared logic, and beta release flow.</dd>
+              <dd>MAUI / Blazor Hybrid app, compatibility layer, shared logic, content-source support, and beta release flow.</dd>
+            </div>
+            <div>
+              <dt>Content</dt>
+              <dd>Book of Xellarant works as an Aurora Lights content source, modeled from elements-1 examples.</dd>
             </div>
             <div>
               <dt>Result</dt>
@@ -221,6 +245,30 @@
             <div>
               <dt>Result</dt>
               <dd>A builder-ready runtime foundation that still respects legacy authoring formats.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="case-study">
+          <div>
+            <h3>Aurora XML Helper</h3>
+            <p>
+              Authoring Aurora XML by hand is slow, especially when a source
+              starts as a PDF or OCR pass that still needs human review.
+            </p>
+          </div>
+          <dl>
+            <div>
+              <dt>Built</dt>
+              <dd>Static browser parser, review UI, XML generator, ZIP export, and Aurora shape validation.</dd>
+            </div>
+            <div>
+              <dt>Origin</dt>
+              <dd>Content patterns from Book of Xellarant and elements-1 helped shape the deterministic parser logic.</dd>
+            </div>
+            <div>
+              <dt>Result</dt>
+              <dd>A local-first helper that turns supplement text into editable Aurora-compatible content packages.</dd>
             </div>
           </dl>
         </div>
