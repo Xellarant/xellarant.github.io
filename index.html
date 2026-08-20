@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta
       name="description"
-      content="Xellarant portfolio: .NET applications, Aurora XML tooling, legacy modernization, SQLite runtimes, and release automation."
+      content="Xellarant portfolio: full-stack .NET and JavaScript tooling, Node.js regression workflows, SQL runtimes, integration logic, and release automation."
     >
     <title>Xellarant | Software Engineering Portfolio</title>
     <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
@@ -34,15 +34,22 @@
         <div class="hero-copy">
           <h1>Xellarant</h1>
           <p class="lead">
-            Software engineer building practical .NET tools for legacy
-            modernization, data-rich runtimes, and release workflows real users
-            can live with.
+            Software engineer building full-stack tools across .NET,
+            JavaScript/Node.js, SQL-backed runtimes, and automation for
+            integration-heavy workflows.
           </p>
           <p>
-            I like the in-between work: preserving existing content, making
-            complex rules understandable, and getting polished builds into
-            people's hands without turning the process into theater.
+            I enjoy the communication layer of software: helping people turn
+            ideas, constraints, and wish lists into concrete deliverables that
+            solve the underlying problem and feel good to use.
           </p>
+          <div class="signal-list" aria-label="Relevant technical strengths">
+            <span>JavaScript / Node.js</span>
+            <span>C# / .NET</span>
+            <span>SQL / SQLite</span>
+            <span>Integration design</span>
+            <span>CI/CD workflows</span>
+          </div>
           <div class="hero-actions" aria-label="Primary links">
             <a class="button button-primary" href="#projects">View Projects</a>
             <a class="button button-secondary" href="https://github.com/Xellarant" target="_blank" rel="noopener">GitHub</a>
@@ -59,22 +66,21 @@
             <div class="identity-note">
               <strong>Personal rule</strong>
               <p>
-                Keep the old thing useful while the better thing learns to stand
-                on its own.
+                Solve the problem, build the thing, integrate it into the system.
               </p>
             </div>
             <div class="craft-list">
               <div>
-                <span>01</span>
-                <p>Read the system before rewriting it.</p>
+                <span>Solve</span>
+                <p>Find the real constraint before reaching for the fix.</p>
               </div>
               <div>
-                <span>02</span>
-                <p>Make the runtime understandable.</p>
+                <span>Build</span>
+                <p>Make the useful part concrete enough to test.</p>
               </div>
               <div>
-                <span>03</span>
-                <p>Ship something people can actually open.</p>
+                <span>Integrate</span>
+                <p>Fit the new work back into the tools people already use.</p>
               </div>
             </div>
           </div>
@@ -92,10 +98,11 @@
 
         <div class="project-grid">
           <article class="project-card">
-            <div class="project-art art-aurora" aria-hidden="true">
-              <span>Aurora</span>
+            <div class="project-media art-aurora" aria-hidden="true">
+              <img src="assets/aurora-reflections-logo.png" alt="">
             </div>
             <h3>Aurora Lights</h3>
+            <p class="project-stack">C# | .NET 10 | MAUI | Blazor Hybrid | SQLite | GitHub Actions</p>
             <p>
               A community-led modernization of the legacy Aurora character
               builder, centered on a .NET 10 MAUI / Blazor Hybrid client that
@@ -111,11 +118,35 @@
           </article>
 
           <article class="project-card">
-            <div class="project-art art-translator" aria-hidden="true">
-              <span>XML</span>
-              <span>SQL</span>
+            <div class="project-media art-constellations" aria-hidden="true">
+              <img src="assets/aurora-constellations-logo.png" alt="">
             </div>
-            <h3>AuroraTranslator</h3>
+            <h3>Aurora Constellations</h3>
+            <p class="project-stack">JavaScript | Node.js tooling | PDF.js | Vitest | Playwright | XML export</p>
+            <p>
+              A static JavaScript browser tool, previously Aurora XML Helper,
+              for converting text/OCR D&amp;D supplement PDFs into
+              Aurora-compatible XML with deterministic local parsing, review,
+              validation, and export workflows.
+            </p>
+            <ul>
+              <li>Browser-local PDF.js text extraction</li>
+              <li>Node-driven Vitest regression and browser smoke scripts</li>
+              <li>Editable review tabs, JSZip packaging, and Aurora shape validation</li>
+              <li>Parser patterns informed by real content-source authoring</li>
+            </ul>
+            <div class="project-links">
+              <a href="https://xellarant.github.io/AuroraXMLHelper/" target="_blank" rel="noopener">Open live app</a>
+              <a href="https://github.com/Xellarant/AuroraXMLHelper" target="_blank" rel="noopener">Open repository</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media art-translator" aria-hidden="true">
+              <img src="assets/aurora-translator-icon.png" alt="">
+            </div>
+            <h3>Aurora Translator</h3>
+            <p class="project-stack">C# | .NET 10 | SQLite | XML import | rules runtime | diagnostics</p>
             <p>
               A .NET 10 CLI and runtime foundation that imports Aurora XML into
               SQLite, evaluates rules, and emits app-facing character state.
@@ -127,44 +158,55 @@
             </ul>
             <a href="https://github.com/Xellarant/AuroraTranslator" target="_blank" rel="noopener">Open repository</a>
           </article>
+        </div>
 
-          <article class="project-card">
-            <div class="project-art art-helper" aria-hidden="true">
-              <span>PDF</span>
-              <span>Review</span>
-              <span>XML</span>
-            </div>
-            <h3>Aurora XML Helper</h3>
+        <div class="additional-work">
+          <div class="section-heading compact-heading">
+            <h2>Additional Work</h2>
             <p>
-              A static browser tool for converting text/OCR D&amp;D supplement
-              PDFs into Aurora-compatible XML with deterministic local parsing,
-              review, validation, and export workflows.
+              Adjacent work that rounds out the portfolio story: stakeholder
+              prototypes, content sources, release automation, and
+              public-facing communication.
             </p>
-            <ul>
-              <li>Browser-local PDF text extraction</li>
-              <li>Editable review tabs and Aurora shape validation</li>
-              <li>Parser patterns informed by real content-source authoring</li>
-            </ul>
-            <a href="https://xellarant.github.io/AuroraXMLHelper/" target="_blank" rel="noopener">Open live app</a>
-          </article>
-
-          <article class="project-card">
-            <div class="project-art art-spirits" aria-hidden="true">
-              <span>Alpha</span>
-            </div>
-            <h3>Wild Spirits</h3>
-            <p>
-              A visual novel project with manual GitHub Actions workflows for
-              producing friend-facing alpha builds across desktop and mobile
-              targets.
-            </p>
-            <ul>
-              <li>Windows, macOS, Android, and iOS-oriented artifacts</li>
-              <li>Tester-friendly prerelease packaging</li>
-              <li>Clear separation of alpha sharing and store signing</li>
-            </ul>
-            <span class="private-note">Private repository</span>
-          </article>
+          </div>
+          <div class="additional-work-list">
+            <article>
+              <h3>
+                <a href="https://idle-handz.github.io/Student-Sherpa-Prototype/" target="_blank" rel="noopener">Student Sherpa Light</a>
+              </h3>
+              <p>
+                Stakeholder-review prototype for a campus outreach workflow,
+                pairing a lightweight app mockup with requirements,
+                assumptions, acceptance examples, and discovery planning.
+              </p>
+            </article>
+            <article>
+              <h3>The Book of Xellarant</h3>
+              <p>
+                Aurora-compatible content source for Aurora Lights, modeled
+                from elements-1 examples and later used to shape parser and
+                validation patterns in Aurora Constellations.
+              </p>
+            </article>
+            <article>
+              <h3>Wild Spirits</h3>
+              <p>
+                Private visual novel project with GitHub Actions workflows for
+                friend-facing alpha builds, Android APK sharing, and
+                cross-platform tester artifacts.
+              </p>
+            </article>
+            <article>
+              <h3>
+                <a href="https://idlehandz.com/" target="_blank" rel="noopener">Idle Handz</a>
+              </h3>
+              <p>
+                Pop-culture and creative media hub for blogging, community
+                updates, and public-facing storytelling outside the Aurora
+                toolchain.
+              </p>
+            </article>
+          </div>
         </div>
       </section>
 
@@ -172,26 +214,32 @@
         <div class="section-heading">
           <h2>Technical Focus</h2>
           <p>
-            The work sits where product continuity, domain rules, and practical
-            delivery meet.
+            I like the shape of the work before the shape is obvious: listening
+            for the real goal, turning rough ideas into shared language, and
+            finding a practical path forward. From there, I can carry the idea
+            into prototypes, integrations, optimizations, and usable releases.
           </p>
         </div>
         <div class="focus-list">
           <div>
-            <h3>.NET applications</h3>
-            <p>C#, .NET 10, MAUI, Blazor Hybrid, WPF modernization.</p>
+            <h3>Ideation and problem solving</h3>
+            <p>Clarify the goal, expose constraints, and find an approach people can actually evaluate.</p>
           </div>
           <div>
-            <h3>Data runtimes</h3>
-            <p>SQLite schema design, XML import pipelines, browser-local authoring tools.</p>
+            <h3>Communication and translation</h3>
+            <p>Turn stakeholder wish lists into shared language, realistic scope, and concrete deliverables.</p>
           </div>
           <div>
-            <h3>Rules and compatibility</h3>
-            <p>Expression evaluation, migration paths, regression fixtures.</p>
+            <h3>Prototype to product</h3>
+            <p>Build the first useful version, then harden the parts that earn their place.</p>
           </div>
           <div>
-            <h3>Release automation</h3>
-            <p>GitHub Actions, prereleases, installers, tester artifacts.</p>
+            <h3>Integration glue</h3>
+            <p>Connect older files, browser tools, SQLite data, and app surfaces without losing context.</p>
+          </div>
+          <div>
+            <h3>Delivery follow-through</h3>
+            <p>Use tests, automation, optimization, and release paths to make the work usable after the idea phase.</p>
           </div>
         </div>
       </section>
@@ -230,28 +278,7 @@
 
         <div class="case-study">
           <div>
-            <h3>AuroraTranslator</h3>
-            <p>
-              Aurora XML behaves like structured content and a rules DSL, so the
-              runtime needs query speed without flattening away important source
-              detail.
-            </p>
-          </div>
-          <dl>
-            <div>
-              <dt>Built</dt>
-              <dd>SQLite importer, expression parser, diagnostics, app-facing views, and character-state evaluator.</dd>
-            </div>
-            <div>
-              <dt>Result</dt>
-              <dd>A builder-ready runtime foundation that still respects legacy authoring formats.</dd>
-            </div>
-          </dl>
-        </div>
-
-        <div class="case-study">
-          <div>
-            <h3>Aurora XML Helper</h3>
+            <h3>Aurora Constellations</h3>
             <p>
               Authoring Aurora XML by hand is slow, especially when a source
               starts as a PDF or OCR pass that still needs human review.
@@ -260,7 +287,7 @@
           <dl>
             <div>
               <dt>Built</dt>
-              <dd>Static browser parser, review UI, XML generator, ZIP export, and Aurora shape validation.</dd>
+              <dd>Static JavaScript parser, Node/Vitest regression harness, browser smoke script, XML generator, ZIP export, and Aurora shape validation.</dd>
             </div>
             <div>
               <dt>Origin</dt>
@@ -275,20 +302,21 @@
 
         <div class="case-study">
           <div>
-            <h3>Wild Spirits</h3>
+            <h3>Aurora Translator</h3>
             <p>
-              Early testers need repeatable builds without the overhead of a
-              production app-store release process.
+              Aurora XML behaves like structured content and a rules DSL, so the
+              runtime needs query speed without flattening away important source
+              detail.
             </p>
           </div>
           <dl>
             <div>
               <dt>Built</dt>
-              <dd>Manual alpha workflows, cleaner release assets, Android APK sharing, and iOS build artifacts.</dd>
+              <dd>SQLite importer, expression parser, diagnostics, app-facing views, and character-state evaluator.</dd>
             </div>
             <div>
               <dt>Result</dt>
-              <dd>A practical path for distributing alpha builds and gathering feedback.</dd>
+              <dd>A builder-ready runtime foundation that still respects legacy authoring formats.</dd>
             </div>
           </dl>
         </div>
